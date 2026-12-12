@@ -1,17 +1,34 @@
-# dulak12
+# Aplikasi Full-Stack Manajemen Menu & Stok Kafe
 
-A new Flutter project.
+Proyek Remedial Praktikum Pengembangan Aplikasi Web (PAW) — 2026  
+**Stack:** Express 5 + TypeORM + PostgreSQL 16 (Backend) & SvelteKit + Svelte 5 Runes + Adapter Static (Frontend)
 
-## Getting Started
+## Struktur Folder
+- `remedial-api-kafe/` — Backend REST API dengan autentikasi JWT
+- `remedial-web-kafe/` — Frontend SPA SvelteKit
 
-This project is a starting point for a Flutter application.
+## Cara Menjalankan
 
-A few resources to get you started if this is your first Flutter project:
+### 1. Database PostgreSQL
+Buat database kosong bernama `kafe_db`:
+```sql
+CREATE DATABASE kafe_db;
+```
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+### 2. Jalankan Backend (`remedial-api-kafe`)
+```bash
+cd remedial-api-kafe
+cp .env.example .env
+npm install
+npm run dev
+```
+Server berjalan di `http://localhost:4000`.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+### 3. Jalankan Frontend (`remedial-web-kafe`)
+```bash
+cd remedial-web-kafe
+cp .env.example .env
+npm install
+npm run dev
+```
+Aplikasi web berjalan di `http://localhost:5173`.
